@@ -335,3 +335,39 @@ i
 msgSelectDir (//)
 Select directory
 ;
+;
+; Commodity and VMM startup errors
+;
+msgCreateCommodityPortError (//)
+Couldn't create commodities port\n
+;
+msgOutOfSignals (//)
+Ran out of signals\n
+;
+msgPortNameOutOfMem (//)
+Not enough memory for portname\n
+;
+msgCreateBrokerError (//)
+Couldn't create broker\n
+;
+msgCreateCommodityHotkeyError (//)
+Couldn't create commodity hotkey\n
+;
+msgInvalidEnableHotkey (//)
+Invalid hotkey for VM enable\n
+;
+msgInvalidDisableHotkey (//)
+Invalid hotkey for VM disable\n
+;
+msgCreateTemporaryPortError (//)
+Couldn't create temporary port\n
+;
+msgLoadVMMExecutableError (//)
+Couldn't load VMM executable\n
+;
+msgCreateVMMManagerError (//)
+Couldn't create VMM_Manager process\n
+;
+msgInstallCommodityError (//)
+Couldn't install commodity\n
+;
