@@ -371,3 +371,12 @@ Couldn't create VMM_Manager process\n
 msgInstallCommodityError (//)
 Couldn't install commodity\n
 ;
+;
+; Commodity enable/disable hotkey installation errors
+;
+msgInstallEnableHotkeyError (//)
+Couldn't install Enable hotkey\n
+;
+msgInstallDisableHotkeyError (//)
+Couldn't install Disable hotkey\n
+;
