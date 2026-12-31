@@ -426,3 +426,60 @@ msgSelectDir
 Hautatu direktorioa
 ; Select directory
 ;
+; Commodity and VMM startup errors
+;
+msgCreateCommodityPortError
+Ezin da commodities ataka sortu\n
+; Couldn't create commodities port\n
+;
+msgOutOfSignals
+Seinaleak agortu dira\n
+; Ran out of signals\n
+;
+msgPortNameOutOfMem
+Ez dago nahikoa memoriarik atakaren izenerako\n
+; Not enough memory for portname\n
+;
+msgCreateBrokerError
+Ezin da brokerra sortu\n
+; Couldn't create broker\n
+;
+msgCreateCommodityHotkeyError
+Ezin da commodity laster-tekla sortu\n
+; Couldn't create commodity hotkey\n
+;
+msgInvalidEnableHotkey
+VM gaitzeko laster-tekla baliogabea\n
+; Invalid hotkey for VM enable\n
+;
+msgInvalidDisableHotkey
+VM desgaitzeko laster-tekla baliogabea\n
+; Invalid hotkey for VM disable\n
+;
+msgCreateTemporaryPortError
+Ezin da aldi baterako ataka sortu\n
+; Couldn't create temporary port\n
+;
+msgLoadVMMExecutableError
+Ezin da VMM exekutagarria kargatu\n
+; Couldn't load VMM executable\n
+;
+msgCreateVMMManagerError
+Ezin da VMM_Manager prozesua sortu\n
+; Couldn't create VMM_Manager process\n
+;
+msgInstallCommodityError
+Ezin da commodity-a instalatu\n
+; Couldn't install commodity\n
+;
+;
+; Commodity enable/disable hotkey installation errors
+;
+msgInstallEnableHotkeyError
+Ezin da gaitzeko laster-tekla instalatu\n
+; Couldn't install Enable hotkey\n
+;
+msgInstallDisableHotkeyError
+Ezin da desgaitzeko laster-tekla instalatu\n
+; Couldn't install Disable hotkey\n
+;

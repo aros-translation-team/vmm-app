@@ -426,3 +426,60 @@ msgSelectDir
 Selecteer map
 ; Select directory
 ;
+; Commodity and VMM startup errors
+;
+msgCreateCommodityPortError
+Kon commodities-poort niet aanmaken\n
+; Couldn't create commodities port\n
+;
+msgOutOfSignals
+Geen vrije signalen meer\n
+; Ran out of signals\n
+;
+msgPortNameOutOfMem
+Onvoldoende geheugen voor poortnaam\n
+; Not enough memory for portname\n
+;
+msgCreateBrokerError
+Kon broker niet aanmaken\n
+; Couldn't create broker\n
+;
+msgCreateCommodityHotkeyError
+Kon commodity-hotkey niet aanmaken\n
+; Couldn't create commodity hotkey\n
+;
+msgInvalidEnableHotkey
+Ongeldige hotkey voor VM inschakelen\n
+; Invalid hotkey for VM enable\n
+;
+msgInvalidDisableHotkey
+Ongeldige hotkey voor VM uitschakelen\n
+; Invalid hotkey for VM disable\n
+;
+msgCreateTemporaryPortError
+Kon tijdelijke poort niet aanmaken\n
+; Couldn't create temporary port\n
+;
+msgLoadVMMExecutableError
+Kon VMM-programmabestand niet laden\n
+; Couldn't load VMM executable\n
+;
+msgCreateVMMManagerError
+Kon proces VMM_Manager niet aanmaken\n
+; Couldn't create VMM_Manager process\n
+;
+msgInstallCommodityError
+Kon commodity niet installeren\n
+; Couldn't install commodity\n
+;
+;
+; Commodity enable/disable hotkey installation errors
+;
+msgInstallEnableHotkeyError
+Kon hotkey voor inschakelen niet installeren\n
+; Couldn't install Enable hotkey\n
+;
+msgInstallDisableHotkeyError
+Kon hotkey voor uitschakelen niet installeren\n
+; Couldn't install Disable hotkey\n
+;

@@ -333,3 +333,60 @@ i
 msgSelectDir
 Выбрать директорию
 ;
+; Commodity and VMM startup errors
+;
+msgCreateCommodityPortError
+Не могу создать порт commodities\n
+; Couldn't create commodities port\n
+;
+msgOutOfSignals
+Не осталось свободных сигналов\n
+; Ran out of signals\n
+;
+msgPortNameOutOfMem
+Недостаточно памяти для имени порта\n
+; Not enough memory for portname\n
+;
+msgCreateBrokerError
+Не могу создать брокер\n
+; Couldn't create broker\n
+;
+msgCreateCommodityHotkeyError
+Не могу создать горячую клавишу commodity\n
+; Couldn't create commodity hotkey\n
+;
+msgInvalidEnableHotkey
+Недопустимая горячая клавиша для включения VM\n
+; Invalid hotkey for VM enable\n
+;
+msgInvalidDisableHotkey
+Недопустимая горячая клавиша для выключения VM\n
+; Invalid hotkey for VM disable\n
+;
+msgCreateTemporaryPortError
+Не могу создать временный порт\n
+; Couldn't create temporary port\n
+;
+msgLoadVMMExecutableError
+Не могу загрузить исполняемый файл VMM\n
+; Couldn't load VMM executable\n
+;
+msgCreateVMMManagerError
+Не могу создать процесс VMM_Manager\n
+; Couldn't create VMM_Manager process\n
+;
+msgInstallCommodityError
+Не могу установить commodity\n
+; Couldn't install commodity\n
+;
+;
+; Commodity enable/disable hotkey installation errors
+;
+msgInstallEnableHotkeyError
+Не могу установить горячую клавишу включения\n
+; Couldn't install Enable hotkey\n
+;
+msgInstallDisableHotkeyError
+Не могу установить горячую клавишу выключения\n
+; Couldn't install Disable hotkey\n
+;

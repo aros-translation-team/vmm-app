@@ -426,3 +426,60 @@ msgSelectDir
 Vyberte adresáø
 ; Select directory
 ;
+; Commodity and VMM startup errors
+;
+msgCreateCommodityPortError
+Nelze vytvoøit port pro commodities\n
+; Couldn't create commodities port\n
+;
+msgOutOfSignals
+Do¹ly volné signály\n
+; Ran out of signals\n
+;
+msgPortNameOutOfMem
+Nedostatek pamìti pro název portu\n
+; Not enough memory for portname\n
+;
+msgCreateBrokerError
+Nelze vytvoøit broker\n
+; Couldn't create broker\n
+;
+msgCreateCommodityHotkeyError
+Nelze vytvoøit klávesovou zkratku pro commodity\n
+; Couldn't create commodity hotkey\n
+;
+msgInvalidEnableHotkey
+Neplatná klávesová zkratka pro zapnutí VM\n
+; Invalid hotkey for VM enable\n
+;
+msgInvalidDisableHotkey
+Neplatná klávesová zkratka pro vypnutí VM\n
+; Invalid hotkey for VM disable\n
+;
+msgCreateTemporaryPortError
+Nelze vytvoøit doèasný port\n
+; Couldn't create temporary port\n
+;
+msgLoadVMMExecutableError
+Nelze naèíst spustitelný soubor VMM\n
+; Couldn't load VMM executable\n
+;
+msgCreateVMMManagerError
+Nelze vytvoøit proces VMM_Manager\n
+; Couldn't create VMM_Manager process\n
+;
+msgInstallCommodityError
+Nelze nainstalovat commodity\n
+; Couldn't install commodity\n
+;
+;
+; Commodity enable/disable hotkey installation errors
+;
+msgInstallEnableHotkeyError
+Nelze nainstalovat klávesovou zkratku pro zapnutí\n
+; Couldn't install Enable hotkey\n
+;
+msgInstallDisableHotkeyError
+Nelze nainstalovat klávesovou zkratku pro vypnutí\n
+; Couldn't install Disable hotkey\n
+;

@@ -426,3 +426,60 @@ msgSelectDir
 Seleccionar directori
 ; Select directory
 ;
+; Commodity and VMM startup errors
+;
+msgCreateCommodityPortError
+No s'ha pogut crear el port de commodities\n
+; Couldn't create commodities port\n
+;
+msgOutOfSignals
+S'han exhaurit els senyals\n
+; Ran out of signals\n
+;
+msgPortNameOutOfMem
+No hi ha prou memòria per al nom del port\n
+; Not enough memory for portname\n
+;
+msgCreateBrokerError
+No s'ha pogut crear el broker\n
+; Couldn't create broker\n
+;
+msgCreateCommodityHotkeyError
+No s'ha pogut crear la drecera de la commodity\n
+; Couldn't create commodity hotkey\n
+;
+msgInvalidEnableHotkey
+Drecera no vàlida per activar la VM\n
+; Invalid hotkey for VM enable\n
+;
+msgInvalidDisableHotkey
+Drecera no vàlida per desactivar la VM\n
+; Invalid hotkey for VM disable\n
+;
+msgCreateTemporaryPortError
+No s'ha pogut crear el port temporal\n
+; Couldn't create temporary port\n
+;
+msgLoadVMMExecutableError
+No s'ha pogut carregar l'executable de VMM\n
+; Couldn't load VMM executable\n
+;
+msgCreateVMMManagerError
+No s'ha pogut crear el procés VMM_Manager\n
+; Couldn't create VMM_Manager process\n
+;
+msgInstallCommodityError
+No s'ha pogut instal·lar la commodity\n
+; Couldn't install commodity\n
+;
+;
+; Commodity enable/disable hotkey installation errors
+;
+msgInstallEnableHotkeyError
+No s'ha pogut instal·lar la drecera d'activació\n
+; Couldn't install Enable hotkey\n
+;
+msgInstallDisableHotkeyError
+No s'ha pogut instal·lar la drecera de desactivació\n
+; Couldn't install Disable hotkey\n
+;

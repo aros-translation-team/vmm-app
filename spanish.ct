@@ -447,3 +447,60 @@ msgSelectDir
 Elije directorio
 ;Select directory
 ;
+; Commodity and VMM startup errors
+;
+msgCreateCommodityPortError
+No puedo crear el puerto de commodities\n
+;Couldn't create commodities port\n
+;
+msgOutOfSignals
+No quedan señales libres\n
+;Ran out of signals\n
+;
+msgPortNameOutOfMem
+No hay suficiente memoria para el nombre del puerto\n
+;Not enough memory for portname\n
+;
+msgCreateBrokerError
+No puedo crear el broker\n
+;Couldn't create broker\n
+;
+msgCreateCommodityHotkeyError
+No puedo crear la tecla de la commodity\n
+;Couldn't create commodity hotkey\n
+;
+msgInvalidEnableHotkey
+Tecla no válida para la conexión de la MV\n
+;Invalid hotkey for VM enable\n
+;
+msgInvalidDisableHotkey
+Tecla no válida para la desconexión de la MV\n
+;Invalid hotkey for VM disable\n
+;
+msgCreateTemporaryPortError
+No puedo crear el puerto temporal\n
+;Couldn't create temporary port\n
+;
+msgLoadVMMExecutableError
+No puedo cargar el ejecutable de VMM\n
+;Couldn't load VMM executable\n
+;
+msgCreateVMMManagerError
+No puedo crear el proceso VMM_Manager\n
+;Couldn't create VMM_Manager process\n
+;
+msgInstallCommodityError
+No puedo instalar la commodity\n
+;Couldn't install commodity\n
+;
+;
+; Commodity enable/disable hotkey installation errors
+;
+msgInstallEnableHotkeyError
+No puedo instalar la tecla de conexión\n
+;Couldn't install Enable hotkey\n
+;
+msgInstallDisableHotkeyError
+No puedo instalar la tecla de desconexión\n
+;Couldn't install Disable hotkey\n
+;

@@ -426,3 +426,60 @@ msgSelectDir
 Könyvtár kiválasztása
 ; Select directory
 ;
+; Commodity and VMM startup errors
+;
+msgCreateCommodityPortError
+Nem sikerült létrehozni a commodities portot\n
+; Couldn't create commodities port\n
+;
+msgOutOfSignals
+Elfogytak a szabad jelzések\n
+; Ran out of signals\n
+;
+msgPortNameOutOfMem
+Nincs elég memória a port nevéhez\n
+; Not enough memory for portname\n
+;
+msgCreateBrokerError
+Nem sikerült létrehozni a brókert\n
+; Couldn't create broker\n
+;
+msgCreateCommodityHotkeyError
+Nem sikerült létrehozni a commodity gyorsbillentyût\n
+; Couldn't create commodity hotkey\n
+;
+msgInvalidEnableHotkey
+Érvénytelen gyorsbillentyû a VM bekapcsolásához\n
+; Invalid hotkey for VM enable\n
+;
+msgInvalidDisableHotkey
+Érvénytelen gyorsbillentyû a VM kikapcsolásához\n
+; Invalid hotkey for VM disable\n
+;
+msgCreateTemporaryPortError
+Nem sikerült létrehozni az ideiglenes portot\n
+; Couldn't create temporary port\n
+;
+msgLoadVMMExecutableError
+Nem sikerült betölteni a VMM programfájlt\n
+; Couldn't load VMM executable\n
+;
+msgCreateVMMManagerError
+Nem sikerült létrehozni a VMM_Manager folyamatot\n
+; Couldn't create VMM_Manager process\n
+;
+msgInstallCommodityError
+Nem sikerült telepíteni a commodityt\n
+; Couldn't install commodity\n
+;
+;
+; Commodity enable/disable hotkey installation errors
+;
+msgInstallEnableHotkeyError
+Nem sikerült telepíteni a bekapcsoló gyorsbillentyût\n
+; Couldn't install Enable hotkey\n
+;
+msgInstallDisableHotkeyError
+Nem sikerült telepíteni a kikapcsoló gyorsbillentyût\n
+; Couldn't install Disable hotkey\n
+;

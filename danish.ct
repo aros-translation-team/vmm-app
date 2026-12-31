@@ -441,3 +441,60 @@ msgSelectDir
 Vælg katalog
 ;Select directory
 ;
+; Commodity and VMM startup errors
+;
+msgCreateCommodityPortError
+Kunne ikke oprette commodities-port\n
+;Couldn't create commodities port\n
+;
+msgOutOfSignals
+Ikke flere ledige signaler\n
+;Ran out of signals\n
+;
+msgPortNameOutOfMem
+Utilstrækkelig hukommelse til portnavn\n
+;Not enough memory for portname\n
+;
+msgCreateBrokerError
+Kunne ikke oprette broker\n
+;Couldn't create broker\n
+;
+msgCreateCommodityHotkeyError
+Kunne ikke oprette commodity-hotkey\n
+;Couldn't create commodity hotkey\n
+;
+msgInvalidEnableHotkey
+Ugyldig hotkey til aktivering af VM\n
+;Invalid hotkey for VM enable\n
+;
+msgInvalidDisableHotkey
+Ugyldig hotkey til deaktivering af VM\n
+;Invalid hotkey for VM disable\n
+;
+msgCreateTemporaryPortError
+Kunne ikke oprette midlertidig port\n
+;Couldn't create temporary port\n
+;
+msgLoadVMMExecutableError
+Kunne ikke indlæse VMM-programfilen\n
+;Couldn't load VMM executable\n
+;
+msgCreateVMMManagerError
+Kunne ikke oprette processen VMM_Manager\n
+;Couldn't create VMM_Manager process\n
+;
+msgInstallCommodityError
+Kunne ikke installere commodity\n
+;Couldn't install commodity\n
+;
+;
+; Commodity enable/disable hotkey installation errors
+;
+msgInstallEnableHotkeyError
+Kunne ikke installere hotkey til aktivering\n
+;Couldn't install Enable hotkey\n
+;
+msgInstallDisableHotkeyError
+Kunne ikke installere hotkey til deaktivering\n
+;Couldn't install Disable hotkey\n
+;

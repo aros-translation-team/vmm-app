@@ -441,3 +441,60 @@ msgSelectDir
 Scegli directory
 ;Select directory
 ;
+; Commodity and VMM startup errors
+;
+msgCreateCommodityPortError
+Non posso creare la porta commodities\n
+;Couldn't create commodities port\n
+;
+msgOutOfSignals
+Segnali esauriti\n
+;Ran out of signals\n
+;
+msgPortNameOutOfMem
+Non c'è abbastanza memoria per il nome della porta\n
+;Not enough memory for portname\n
+;
+msgCreateBrokerError
+Non posso creare il broker\n
+;Couldn't create broker\n
+;
+msgCreateCommodityHotkeyError
+Non posso creare la hotkey della commodity\n
+;Couldn't create commodity hotkey\n
+;
+msgInvalidEnableHotkey
+Hotkey non valida per abilitare la MV\n
+;Invalid hotkey for VM enable\n
+;
+msgInvalidDisableHotkey
+Hotkey non valida per disabilitare la MV\n
+;Invalid hotkey for VM disable\n
+;
+msgCreateTemporaryPortError
+Non posso creare la porta temporanea\n
+;Couldn't create temporary port\n
+;
+msgLoadVMMExecutableError
+Non posso caricare l'eseguibile di VMM\n
+;Couldn't load VMM executable\n
+;
+msgCreateVMMManagerError
+Non posso creare il processo VMM_Manager\n
+;Couldn't create VMM_Manager process\n
+;
+msgInstallCommodityError
+Non posso installare la commodity\n
+;Couldn't install commodity\n
+;
+;
+; Commodity enable/disable hotkey installation errors
+;
+msgInstallEnableHotkeyError
+Non posso installare la hotkey di abilitazione\n
+;Couldn't install Enable hotkey\n
+;
+msgInstallDisableHotkeyError
+Non posso installare la hotkey di disabilitazione\n
+;Couldn't install Disable hotkey\n
+;
